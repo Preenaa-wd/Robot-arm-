@@ -1,1 +1,1 @@
-A robotic arm is a programmable mechanical device that works like a human arm. It uses motors, joints and a gripper to pick, move and place objects automatically.
+https://drive.google.com/file/d/1WsIhUV3j4N1hNKjALQ0CdAhHZ_pHn_LU/view?usp=sharing
